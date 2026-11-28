@@ -22,12 +22,13 @@
   },
   "wedstrijdnummer:100791": {
     "initiele_controle_gedaan": true,
-    "laatst_gecontroleerd": "2026-11-06T13:06:57+01:00",
+    "laatst_gecontroleerd": "2026-11-28T21:56:52+01:00",
     "wedstrijd_datum": "2026-12-12T14:45:00+01:00",
     "signature": "cd43101fae4f05a9f9ea",
     "accommodatie": "Sportpark De Zoom",
     "adres": "Zoomweg 4, 6704 PE Wageningen",
-    "parser_versie": 2
+    "parser_versie": 2,
+    "controle_14d_gedaan": true
   },
   "wedstrijdnummer:100917": {
     "initiele_controle_gedaan": true,

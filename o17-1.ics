@@ -123,13 +123,11 @@ DTSTAMP:20261128T000000Z
 DTSTART;TZID=Europe/Amsterdam:20261128T134500
 DTEND;TZID=Europe/Amsterdam:20261128T154500
 SUMMARY:AFGELAST: DVSG O17-1JM - SJO SCP/DSZ O17-1
-DESCRIPTION:Status: afgelast\nCompetitie\nAccommodatie: Sportpark De Hors
- t (Groesb.)\nVeld: Afg.\nControleer bij last-minute wijzigingen altijd V
- oetbal.nl.
+DESCRIPTION:Status: afgelast\nCompetitie\nVeld: Afg.\nControleer bij last
+ -minute wijzigingen altijd Voetbal.nl.
 URL:https://www.vv-scp.nl/524/33208/laatste-uitslagen/wedstrijd-details/
 STATUS:CANCELLED
 SEQUENCE:0
-LOCATION:Hoge Horst 54\, 6562 LE Groesbeek
 END:VEVENT
 BEGIN:VEVENT
 UID:wedstrijd-33211@vv-scp.nl

@@ -132,14 +132,13 @@ UID:wedstrijd-33045@vv-scp.nl
 DTSTAMP:20261128T000000Z
 DTSTART;TZID=Europe/Amsterdam:20261128T151500
 DTEND;TZID=Europe/Amsterdam:20261128T171500
-SUMMARY:SJO SCP/DSZ O14-1 - Spero O14-3
-DESCRIPTION:Competitie\nAccommodatie: Sportpark Schravenhof\nVeld: Hoofdv
- eld\nScheidsrechter: S.W.L. Smits\nControleer bij last-minute wijziginge
- n altijd Voetbal.nl.
+SUMMARY:SJO SCP/DSZ O14-1 - Spero O14-3 (6 - 2)
+DESCRIPTION:Competitie\nEindstand: 6 - 2\nVeld: Hoofdveld\nScheidsrechter
+ : S.W.L. Smits\nControleer bij last-minute wijzigingen altijd Voetbal.nl
+ .
 URL:https://www.vv-scp.nl/524/33045/laatste-uitslagen/wedstrijd-details/
 STATUS:CONFIRMED
 SEQUENCE:0
-LOCATION:Hosterd 65\, 6655 AE Puiflijk
 END:VEVENT
 BEGIN:VEVENT
 UID:wedstrijd-33038@vv-scp.nl
