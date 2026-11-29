@@ -136,13 +136,11 @@ DTSTAMP:20261129T000000Z
 DTSTART;TZID=Europe/Amsterdam:20261129T100000
 DTEND;TZID=Europe/Amsterdam:20261129T120000
 SUMMARY:AFGELAST: vv Ewijk 3 - SCP 2
-DESCRIPTION:Status: afgelast\nCompetitie\nAccommodatie: Sportpark De Blat
- enplak\nVeld: Afg.\nControleer bij last-minute wijzigingen altijd Voetba
- l.nl.
+DESCRIPTION:Status: afgelast\nCompetitie\nVeld: Afg.\nControleer bij last
+ -minute wijzigingen altijd Voetbal.nl.
 URL:https://www.vv-scp.nl/524/32382/laatste-uitslagen/wedstrijd-details/
 STATUS:CANCELLED
 SEQUENCE:0
-LOCATION:Blatenplak 49\, 6644 CH Ewijk
 END:VEVENT
 BEGIN:VEVENT
 UID:wedstrijd-32325@vv-scp.nl
@@ -163,13 +161,13 @@ DTSTAMP:20261129T000000Z
 DTSTART;TZID=Europe/Amsterdam:20261213T120000
 DTEND;TZID=Europe/Amsterdam:20261213T140000
 SUMMARY:WVW 2 - SCP 2
-DESCRIPTION:Competitie\nAccommodatie: Sportpark\nVeld: Veld B - Gradje Al
- bers veld\nScheidsrechter: Anoniem\nControleer bij last-minute wijziging
- en altijd Voetbal.nl.
+DESCRIPTION:Competitie\nAccommodatie: Sportpark De Kamp\nVeld: Veld B - G
+ radje Albers veld\nScheidsrechter: Anoniem\nControleer bij last-minute w
+ ijzigingen altijd Voetbal.nl.
 URL:https://www.vv-scp.nl/524/32344/laatste-uitslagen/wedstrijd-details/
 STATUS:CONFIRMED
 SEQUENCE:0
-LOCATION:De Kamp Wethouder Broekmanstraat 38\, 6551 BE Weurt
+LOCATION:Wethouder Broekmanstraat 38\, 6551 BE Weurt
 END:VEVENT
 BEGIN:VEVENT
 UID:wedstrijd-32275@vv-scp.nl

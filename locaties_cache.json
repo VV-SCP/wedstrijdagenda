@@ -925,11 +925,13 @@
   },
   "wedstrijdnummer:7152": {
     "initiele_controle_gedaan": true,
-    "laatst_gecontroleerd": "2026-10-28T10:43:48+01:00",
+    "laatst_gecontroleerd": "2026-11-29T20:16:29+01:00",
     "wedstrijd_datum": "2026-12-13T12:00:00+01:00",
     "signature": "006236481d4306d6af3d",
-    "accommodatie": "Sportpark",
-    "adres": "De Kamp Wethouder Broekmanstraat 38, 6551 BE Weurt"
+    "accommodatie": "Sportpark De Kamp",
+    "adres": "Wethouder Broekmanstraat 38, 6551 BE Weurt",
+    "controle_14d_gedaan": true,
+    "parser_versie": 2
   },
   "wedstrijdnummer:72288": {
     "initiele_controle_gedaan": true,
