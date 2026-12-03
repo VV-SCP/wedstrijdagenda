@@ -1,13 +1,14 @@
 {
   "wedstrijdnummer:100107": {
     "initiele_controle_gedaan": true,
-    "laatst_gecontroleerd": "2026-11-21T11:00:11+01:00",
+    "laatst_gecontroleerd": "2026-12-03T19:14:09+01:00",
     "wedstrijd_datum": "2026-12-05T10:45:00+01:00",
     "signature": "b95c3299fb4553fd5316",
     "accommodatie": "Sportpark Brakkenstein",
     "adres": "Heemraadstraat 9, 6525 TG Nijmegen",
     "controle_14d_gedaan": true,
-    "parser_versie": 2
+    "parser_versie": 2,
+    "controle_48u_gedaan": true
   },
   "wedstrijdnummer:100190": {
     "initiele_controle_gedaan": true,
@@ -54,9 +55,9 @@
   },
   "wedstrijdnummer:101143": {
     "initiele_controle_gedaan": true,
-    "laatst_gecontroleerd": "2026-12-01T20:26:05+01:00",
+    "laatst_gecontroleerd": "2026-12-03T19:14:09+01:00",
     "wedstrijd_datum": "2026-12-12T12:45:00+01:00",
-    "signature": "a77d570e29c0abbf3050",
+    "signature": "fa57d9cb0593069402bf",
     "accommodatie": "Sportpark De Schoonhorst",
     "adres": "Energieweg 45, 6541 CW Nijmegen",
     "parser_versie": 2,
@@ -86,23 +87,25 @@
   },
   "wedstrijdnummer:102077": {
     "initiele_controle_gedaan": true,
-    "laatst_gecontroleerd": "2026-11-21T11:59:15+01:00",
+    "laatst_gecontroleerd": "2026-12-03T19:14:09+01:00",
     "wedstrijd_datum": "2026-12-05T11:30:00+01:00",
     "signature": "3ea6a0cf7373881f3da7",
     "accommodatie": "Sportpark Mariënbosch",
     "adres": "Nijmeegsebaan 143, 6525 DX Nijmegen",
     "controle_14d_gedaan": true,
-    "parser_versie": 2
+    "parser_versie": 2,
+    "controle_48u_gedaan": true
   },
   "wedstrijdnummer:102100": {
     "initiele_controle_gedaan": true,
-    "laatst_gecontroleerd": "2026-12-01T20:26:05+01:00",
+    "laatst_gecontroleerd": "2026-12-03T19:14:09+01:00",
     "wedstrijd_datum": "2026-12-05T10:30:00+01:00",
-    "signature": "5089dbff3afae329e2f0",
+    "signature": "c353ef373923fe9291a5",
     "accommodatie": "Sportpark Schravenhof",
     "adres": "Hosterd 65, 6655 AE Puiflijk",
     "parser_versie": 2,
-    "controle_14d_gedaan": true
+    "controle_14d_gedaan": true,
+    "controle_48u_gedaan": true
   },
   "wedstrijdnummer:102571": {
     "initiele_controle_gedaan": true,
@@ -150,13 +153,14 @@
   },
   "wedstrijdnummer:103909": {
     "initiele_controle_gedaan": true,
-    "laatst_gecontroleerd": "2026-12-01T20:26:05+01:00",
+    "laatst_gecontroleerd": "2026-12-03T19:14:09+01:00",
     "wedstrijd_datum": "2026-12-05T10:30:00+01:00",
-    "signature": "d2a42b384e885cc32b61",
+    "signature": "6710270ea298b3c9d491",
     "accommodatie": "Sportpark Schravenhof",
     "adres": "Hosterd 65, 6655 AE Puiflijk",
     "parser_versie": 2,
-    "controle_14d_gedaan": true
+    "controle_14d_gedaan": true,
+    "controle_48u_gedaan": true
   },
   "wedstrijdnummer:104150": {
     "initiele_controle_gedaan": true,
@@ -215,13 +219,14 @@
   },
   "wedstrijdnummer:105800": {
     "initiele_controle_gedaan": true,
-    "laatst_gecontroleerd": "2026-12-01T03:13:20+01:00",
+    "laatst_gecontroleerd": "2026-12-03T19:14:09+01:00",
     "wedstrijd_datum": "2026-12-05T08:30:00+01:00",
     "signature": "533b98d63e5dae746a1f",
     "accommodatie": "Sportpark Schravenhof",
     "adres": "Hosterd 65, 6655 AE Puiflijk",
     "controle_14d_gedaan": true,
-    "parser_versie": 2
+    "parser_versie": 2,
+    "controle_48u_gedaan": true
   },
   "wedstrijdnummer:105916": {
     "initiele_controle_gedaan": true,
@@ -334,13 +339,14 @@
   },
   "wedstrijdnummer:109565": {
     "initiele_controle_gedaan": true,
-    "laatst_gecontroleerd": "2026-12-01T20:26:05+01:00",
+    "laatst_gecontroleerd": "2026-12-03T19:14:09+01:00",
     "wedstrijd_datum": "2026-12-05T10:45:00+01:00",
-    "signature": "880b44a2a04b08cfc6ae",
+    "signature": "463c903e9a14a31d80ea",
     "accommodatie": "Sportpark De Leede",
     "adres": "Joachim van Hoemenstraat 2, 4041 GT Kesteren",
     "parser_versie": 2,
-    "controle_14d_gedaan": true
+    "controle_14d_gedaan": true,
+    "controle_48u_gedaan": true
   },
   "wedstrijdnummer:11058": {
     "initiele_controle_gedaan": true,
@@ -1595,63 +1601,69 @@
   },
   "wedstrijdnummer:82586": {
     "initiele_controle_gedaan": true,
-    "laatst_gecontroleerd": "2026-11-21T09:59:59+01:00",
+    "laatst_gecontroleerd": "2026-12-03T19:14:09+01:00",
     "wedstrijd_datum": "2026-12-05T08:30:00+01:00",
     "signature": "18e239cf0b12ead76a1e",
     "accommodatie": "Sportpark De Leijgraaf",
     "adres": "Leigraafseweg 8, 6671 MC Zetten",
     "controle_14d_gedaan": true,
-    "parser_versie": 2
+    "parser_versie": 2,
+    "controle_48u_gedaan": true
   },
   "wedstrijdnummer:82615": {
     "initiele_controle_gedaan": true,
-    "laatst_gecontroleerd": "2026-11-21T09:59:59+01:00",
+    "laatst_gecontroleerd": "2026-12-03T19:14:09+01:00",
     "wedstrijd_datum": "2026-12-05T08:50:00+01:00",
     "signature": "5a590fdef784b3dc434c",
     "accommodatie": "Sportpark De Leijgraaf",
     "adres": "Leigraafseweg 8, 6671 MC Zetten",
     "controle_14d_gedaan": true,
-    "parser_versie": 2
+    "parser_versie": 2,
+    "controle_48u_gedaan": true
   },
   "wedstrijdnummer:82640": {
     "initiele_controle_gedaan": true,
-    "laatst_gecontroleerd": "2026-11-21T09:59:59+01:00",
+    "laatst_gecontroleerd": "2026-12-03T19:14:09+01:00",
     "wedstrijd_datum": "2026-12-05T09:10:00+01:00",
     "signature": "09d39aba80bda627eea9",
     "accommodatie": "Sportpark De Leijgraaf",
     "adres": "Leigraafseweg 8, 6671 MC Zetten",
     "controle_14d_gedaan": true,
-    "parser_versie": 2
+    "parser_versie": 2,
+    "controle_48u_gedaan": true
   },
   "wedstrijdnummer:82708": {
     "initiele_controle_gedaan": true,
-    "laatst_gecontroleerd": "2026-12-01T20:26:05+01:00",
+    "laatst_gecontroleerd": "2026-12-03T19:14:09+01:00",
     "wedstrijd_datum": "2026-12-05T08:30:00+01:00",
-    "signature": "ac9a5962ad782b8f1641",
+    "signature": "4cd6188e200bfb277d28",
     "accommodatie": "Sportpark De Wijchert",
     "adres": "de Wijchert 1, 6603 AH Wijchen",
     "parser_versie": 2,
-    "controle_14d_gedaan": true
+    "controle_14d_gedaan": true,
+    "controle_48u_gedaan": true
   },
   "wedstrijdnummer:82771": {
     "initiele_controle_gedaan": true,
-    "laatst_gecontroleerd": "2026-12-01T20:26:05+01:00",
+    "laatst_gecontroleerd": "2026-12-03T19:14:09+01:00",
     "wedstrijd_datum": "2026-12-05T09:10:00+01:00",
-    "signature": "16cd374355486a207c08",
+    "signature": "01efa98565935c1e222a",
     "accommodatie": "Sportpark De Wijchert",
     "adres": "de Wijchert 1, 6603 AH Wijchen",
     "parser_versie": 2,
-    "controle_14d_gedaan": true
+    "controle_14d_gedaan": true,
+    "controle_48u_gedaan": true
   },
   "wedstrijdnummer:82808": {
     "initiele_controle_gedaan": true,
-    "laatst_gecontroleerd": "2026-12-01T20:26:05+01:00",
+    "laatst_gecontroleerd": "2026-12-03T19:14:09+01:00",
     "wedstrijd_datum": "2026-12-05T08:50:00+01:00",
-    "signature": "7b7e726059b691212f48",
+    "signature": "fe8374b2c2604859b777",
     "accommodatie": "Sportpark De Wijchert",
     "adres": "de Wijchert 1, 6603 AH Wijchen",
     "parser_versie": 2,
-    "controle_14d_gedaan": true
+    "controle_14d_gedaan": true,
+    "controle_48u_gedaan": true
   },
   "wedstrijdnummer:83880": {
     "initiele_controle_gedaan": true,
@@ -1710,13 +1722,14 @@
   },
   "wedstrijdnummer:84563": {
     "initiele_controle_gedaan": true,
-    "laatst_gecontroleerd": "2026-12-01T03:13:20+01:00",
+    "laatst_gecontroleerd": "2026-12-03T19:14:09+01:00",
     "wedstrijd_datum": "2026-12-05T13:00:00+01:00",
-    "signature": "7b1da34dae2442506545",
+    "signature": "4c391e189e4e93cb15f4",
     "accommodatie": "Sportpark Schravenhof",
     "adres": "Hosterd 65, 6655 AE Puiflijk",
     "controle_14d_gedaan": true,
-    "parser_versie": 2
+    "parser_versie": 2,
+    "controle_48u_gedaan": true
   },
   "wedstrijdnummer:85277": {
     "initiele_controle_gedaan": true,
@@ -1742,23 +1755,25 @@
   },
   "wedstrijdnummer:85851": {
     "initiele_controle_gedaan": true,
-    "laatst_gecontroleerd": "2026-11-21T09:59:59+01:00",
+    "laatst_gecontroleerd": "2026-12-03T19:14:09+01:00",
     "wedstrijd_datum": "2026-12-05T09:45:00+01:00",
     "signature": "95b6919f1712d6c10bee",
     "parser_versie": 2,
     "accommodatie": "Sportpark Nieuw Balveren",
     "adres": "Stationsstraat 24 A, 6515 AB Nijmegen",
-    "controle_14d_gedaan": true
+    "controle_14d_gedaan": true,
+    "controle_48u_gedaan": true
   },
   "wedstrijdnummer:86247": {
     "initiele_controle_gedaan": true,
-    "laatst_gecontroleerd": "2026-11-21T09:59:59+01:00",
+    "laatst_gecontroleerd": "2026-12-03T19:14:09+01:00",
     "wedstrijd_datum": "2026-12-05T09:00:00+01:00",
     "signature": "fbc90fc41bcf5b2c4cad",
     "accommodatie": "Sportpark Schaarweide",
     "adres": "Sportlaantje 2, 6616 BD Hernen",
     "controle_14d_gedaan": true,
-    "parser_versie": 2
+    "parser_versie": 2,
+    "controle_48u_gedaan": true
   },
   "wedstrijdnummer:8647": {
     "initiele_controle_gedaan": true,
@@ -1773,13 +1788,14 @@
   },
   "wedstrijdnummer:86588": {
     "initiele_controle_gedaan": true,
-    "laatst_gecontroleerd": "2026-12-01T20:26:05+01:00",
+    "laatst_gecontroleerd": "2026-12-03T19:14:09+01:00",
     "wedstrijd_datum": "2026-12-05T12:30:00+01:00",
-    "signature": "a720c1b3bf818bfbf8cb",
+    "signature": "ead9a6a87137eb6008ce",
     "accommodatie": "Sportpark De Kluis",
     "adres": "Kluissestraat 2, 6581 KW Malden",
     "parser_versie": 2,
-    "controle_14d_gedaan": true
+    "controle_14d_gedaan": true,
+    "controle_48u_gedaan": true
   },
   "wedstrijdnummer:86593": {
     "initiele_controle_gedaan": true,
@@ -1827,23 +1843,25 @@
   },
   "wedstrijdnummer:88253": {
     "initiele_controle_gedaan": true,
-    "laatst_gecontroleerd": "2026-12-01T03:13:20+01:00",
+    "laatst_gecontroleerd": "2026-12-03T19:14:09+01:00",
     "wedstrijd_datum": "2026-12-05T15:30:00+01:00",
     "signature": "55d218e806b9b44a533a",
     "accommodatie": "Sportpark Schravenhof",
     "adres": "Hosterd 65, 6655 AE Puiflijk",
     "controle_14d_gedaan": true,
-    "parser_versie": 2
+    "parser_versie": 2,
+    "controle_48u_gedaan": true
   },
   "wedstrijdnummer:88788": {
     "initiele_controle_gedaan": true,
-    "laatst_gecontroleerd": "2026-12-01T20:26:05+01:00",
+    "laatst_gecontroleerd": "2026-12-03T19:14:09+01:00",
     "wedstrijd_datum": "2026-12-05T09:30:00+01:00",
-    "signature": "1cb601f81980c5ba364c",
+    "signature": "2cc4ce883639ad5af6b6",
     "accommodatie": "Sportpark Schravenhof",
     "adres": "Hosterd 65, 6655 AE Puiflijk",
     "parser_versie": 2,
-    "controle_14d_gedaan": true
+    "controle_14d_gedaan": true,
+    "controle_48u_gedaan": true
   },
   "wedstrijdnummer:88840": {
     "initiele_controle_gedaan": true,
@@ -1858,9 +1876,9 @@
   },
   "wedstrijdnummer:89269": {
     "initiele_controle_gedaan": true,
-    "laatst_gecontroleerd": "2026-12-01T20:26:05+01:00",
+    "laatst_gecontroleerd": "2026-12-03T19:14:09+01:00",
     "wedstrijd_datum": "2026-12-12T15:00:00+01:00",
-    "signature": "da9ffa1495b3a4feabfc",
+    "signature": "5b00985a8c3192c15417",
     "accommodatie": "Sportpark De Horst (Groesb.)",
     "adres": "Hoge Horst 54, 6562 LE Groesbeek",
     "parser_versie": 2,
@@ -1880,9 +1898,9 @@
   },
   "wedstrijdnummer:90166": {
     "initiele_controle_gedaan": true,
-    "laatst_gecontroleerd": "2026-12-01T20:26:05+01:00",
+    "laatst_gecontroleerd": "2026-12-03T19:14:09+01:00",
     "wedstrijd_datum": "2026-12-07T18:30:00+01:00",
-    "signature": "c87d94405e7339b6891c",
+    "signature": "8b67cc9c944a8bc57cec",
     "accommodatie": "Sportpark Schravenhof",
     "adres": "Hosterd 65, 6655 AE Puiflijk",
     "parser_versie": 2,
@@ -1946,13 +1964,14 @@
   },
   "wedstrijdnummer:92215": {
     "initiele_controle_gedaan": true,
-    "laatst_gecontroleerd": "2026-12-01T03:13:20+01:00",
+    "laatst_gecontroleerd": "2026-12-03T19:14:09+01:00",
     "wedstrijd_datum": "2026-12-05T08:30:00+01:00",
     "signature": "c467ce692c20cf4bc0f8",
     "accommodatie": "Sportpark Schravenhof",
     "adres": "Hosterd 65, 6655 AE Puiflijk",
     "controle_14d_gedaan": true,
-    "parser_versie": 2
+    "parser_versie": 2,
+    "controle_48u_gedaan": true
   },
   "wedstrijdnummer:92332": {
     "initiele_controle_gedaan": true,
@@ -2110,13 +2129,14 @@
   },
   "wedstrijdnummer:95055": {
     "initiele_controle_gedaan": true,
-    "laatst_gecontroleerd": "2026-11-21T16:02:16+01:00",
+    "laatst_gecontroleerd": "2026-12-03T19:14:09+01:00",
     "wedstrijd_datum": "2026-12-05T15:30:00+01:00",
     "signature": "704ec2a9e2199ce500e2",
     "parser_versie": 2,
     "accommodatie": "Sportpark Ressen",
     "adres": "Ressensestraat 30 B, 6684 DA Ressen",
-    "controle_14d_gedaan": true
+    "controle_14d_gedaan": true,
+    "controle_48u_gedaan": true
   },
   "wedstrijdnummer:95185": {
     "initiele_controle_gedaan": true,
@@ -2142,9 +2162,9 @@
   },
   "wedstrijdnummer:95963": {
     "initiele_controle_gedaan": true,
-    "laatst_gecontroleerd": "2026-12-01T20:26:05+01:00",
+    "laatst_gecontroleerd": "2026-12-03T19:14:09+01:00",
     "wedstrijd_datum": "2026-12-19T10:30:00+01:00",
-    "signature": "1c890e8fc2ef83f0f3f0",
+    "signature": "1cfd5aad9d43f7ee3622",
     "accommodatie": "Sportpark Brakkenstein",
     "adres": "Heemraadstraat 9, 6525 TG Nijmegen",
     "parser_versie": 2,
@@ -2238,9 +2258,9 @@
   },
   "wedstrijdnummer:98070": {
     "initiele_controle_gedaan": true,
-    "laatst_gecontroleerd": "2026-12-01T20:26:05+01:00",
+    "laatst_gecontroleerd": "2026-12-03T19:14:09+01:00",
     "wedstrijd_datum": "2026-12-12T12:00:00+01:00",
-    "signature": "fd446e7881560eb2df34",
+    "signature": "3e8c0151f4f9da35c240",
     "parser_versie": 2,
     "accommodatie": "Sportpark Walburgen",
     "adres": "Nijmeegsestraat 65 B, 6691 CM Gendt",
@@ -2248,13 +2268,14 @@
   },
   "wedstrijdnummer:99014": {
     "initiele_controle_gedaan": true,
-    "laatst_gecontroleerd": "2026-12-01T20:26:05+01:00",
+    "laatst_gecontroleerd": "2026-12-03T19:14:09+01:00",
     "wedstrijd_datum": "2026-12-05T11:30:00+01:00",
-    "signature": "2e3862e003310504d332",
+    "signature": "9016762fcb2280c433a8",
     "accommodatie": "Sportpark Bretagne",
     "adres": "Polderstraat 22, 6666 LD Heteren",
     "parser_versie": 2,
-    "controle_14d_gedaan": true
+    "controle_14d_gedaan": true,
+    "controle_48u_gedaan": true
   },
   "wedstrijdnummer:99057": {
     "initiele_controle_gedaan": true,
@@ -2269,9 +2290,9 @@
   },
   "wedstrijdnummer:99370": {
     "initiele_controle_gedaan": true,
-    "laatst_gecontroleerd": "2026-12-01T20:26:05+01:00",
+    "laatst_gecontroleerd": "2026-12-03T19:14:09+01:00",
     "wedstrijd_datum": "2026-12-09T19:00:00+01:00",
-    "signature": "a23d2f64550a14c75a71",
+    "signature": "9755015f36d0acb69713",
     "accommodatie": "Sportpark Schravenhof",
     "adres": "Hosterd 65, 6655 AE Puiflijk",
     "parser_versie": 2,
