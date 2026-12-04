@@ -182,8 +182,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wedstrijd-33310@vv-scp.nl
 DTSTAMP:20261204T000000Z
-DTSTART;TZID=Europe/Amsterdam:20261220T140000
-DTEND;TZID=Europe/Amsterdam:20261220T160000
+DTSTART;TZID=Europe/Amsterdam:20261215T200000
+DTEND;TZID=Europe/Amsterdam:20261215T220000
 SUMMARY:SCP 1 - SV Waalstad 1
 DESCRIPTION:Competitie\nAccommodatie: Sportpark Schravenhof\nVeld: veld 1
  \nScheidsrechter: A. Winters\nControleer bij last-minute wijzigingen alt
