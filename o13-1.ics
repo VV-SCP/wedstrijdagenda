@@ -120,14 +120,13 @@ UID:wedstrijd-33020@vv-scp.nl
 DTSTAMP:20261205T000000Z
 DTSTART;TZID=Europe/Amsterdam:20261205T104500
 DTEND;TZID=Europe/Amsterdam:20261205T124500
-SUMMARY:Kesteren O13-1 - SJO SCP/DSZ O13-1
-DESCRIPTION:Competitie\nAccommodatie: Sportpark De Leede\nVeld: 1 - Hoofd
- gras\nScheidsrechter: H. van Donselaar\nControleer bij last-minute wijzi
- gingen altijd Voetbal.nl.
+SUMMARY:Kesteren O13-1 - SJO SCP/DSZ O13-1 (2 - 1)
+DESCRIPTION:Competitie\nEindstand: 2 - 1\nVeld: 1 - Hoofdgras\nScheidsrec
+ hter: H. van Donselaar\nControleer bij last-minute wijzigingen altijd Vo
+ etbal.nl.
 URL:https://www.vv-scp.nl/524/33020/laatste-uitslagen/wedstrijd-details/
 STATUS:CONFIRMED
 SEQUENCE:0
-LOCATION:Joachim van Hoemenstraat 2\, 4041 GT Kesteren
 END:VEVENT
 BEGIN:VEVENT
 UID:wedstrijd-33319@vv-scp.nl

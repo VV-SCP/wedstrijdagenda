@@ -122,13 +122,12 @@ UID:wedstrijd-33211@vv-scp.nl
 DTSTAMP:20261205T000000Z
 DTSTART;TZID=Europe/Amsterdam:20261205T130000
 DTEND;TZID=Europe/Amsterdam:20261205T150000
-SUMMARY:SJO SCP/DSZ O17-1 - ST VDS'25-Batavia O17-1
-DESCRIPTION:Competitie\nAccommodatie: Sportpark Schravenhof\nVeld: Hoofdv
- eld\nControleer bij last-minute wijzigingen altijd Voetbal.nl.
+SUMMARY:SJO SCP/DSZ O17-1 - ST VDS'25-Batavia O17-1 (7 - 1)
+DESCRIPTION:Competitie\nEindstand: 7 - 1\nVeld: Hoofdveld\nScheidsrechter
+ : W. Hol\nControleer bij last-minute wijzigingen altijd Voetbal.nl.
 URL:https://www.vv-scp.nl/524/33211/laatste-uitslagen/wedstrijd-details/
 STATUS:CONFIRMED
 SEQUENCE:0
-LOCATION:Hosterd 65\, 6655 AE Puiflijk
 END:VEVENT
 BEGIN:VEVENT
 UID:wedstrijd-33320@vv-scp.nl

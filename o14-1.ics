@@ -145,13 +145,12 @@ UID:wedstrijd-33038@vv-scp.nl
 DTSTAMP:20261205T000000Z
 DTSTART;TZID=Europe/Amsterdam:20261205T104500
 DTEND;TZID=Europe/Amsterdam:20261205T124500
-SUMMARY:Brakkenstein O14-2 - SJO SCP/DSZ O14-1
-DESCRIPTION:Competitie\nAccommodatie: Sportpark Brakkenstein\nVeld: 1\nCo
- ntroleer bij last-minute wijzigingen altijd Voetbal.nl.
+SUMMARY:Brakkenstein O14-2 - SJO SCP/DSZ O14-1 (3 - 2)
+DESCRIPTION:Competitie\nEindstand: 3 - 2\nVeld: 1\nScheidsrechter: Anonie
+ m\nControleer bij last-minute wijzigingen altijd Voetbal.nl.
 URL:https://www.vv-scp.nl/524/33038/laatste-uitslagen/wedstrijd-details/
 STATUS:CONFIRMED
 SEQUENCE:0
-LOCATION:Heemraadstraat 9\, 6525 TG Nijmegen
 END:VEVENT
 BEGIN:VEVENT
 UID:wedstrijd-33040@vv-scp.nl

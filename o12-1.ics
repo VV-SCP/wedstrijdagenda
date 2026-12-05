@@ -124,14 +124,13 @@ UID:wedstrijd-32874@vv-scp.nl
 DTSTAMP:20261205T000000Z
 DTSTART;TZID=Europe/Amsterdam:20261205T103000
 DTEND;TZID=Europe/Amsterdam:20261205T123000
-SUMMARY:SJO SCP/DSZ O12-1 - DIO '30 O12-1
-DESCRIPTION:Competitie\nAccommodatie: Sportpark Schravenhof\nVeld: Hoofdv
- eld A\nScheidsrechter: Anoniem\nControleer bij last-minute wijzigingen a
- ltijd Voetbal.nl.
+SUMMARY:SJO SCP/DSZ O12-1 - DIO '30 O12-1 (4 - 3)
+DESCRIPTION:Competitie\nEindstand: 4 - 3\nVeld: Hoofdveld A\nScheidsrecht
+ er: R.S. Baars\nControleer bij last-minute wijzigingen altijd Voetbal.nl
+ .
 URL:https://www.vv-scp.nl/524/32874/laatste-uitslagen/wedstrijd-details/
 STATUS:CONFIRMED
 SEQUENCE:0
-LOCATION:Hosterd 65\, 6655 AE Puiflijk
 END:VEVENT
 BEGIN:VEVENT
 UID:wedstrijd-32858@vv-scp.nl

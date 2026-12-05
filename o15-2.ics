@@ -132,14 +132,12 @@ UID:wedstrijd-32923@vv-scp.nl
 DTSTAMP:20261205T000000Z
 DTSTART;TZID=Europe/Amsterdam:20261205T123000
 DTEND;TZID=Europe/Amsterdam:20261205T143000
-SUMMARY:Union O15-2 - SJO SCP/DSZ O15-2
-DESCRIPTION:Competitie\nAccommodatie: Sportpark De Kluis\nVeld: veld 4\nS
- cheidsrechter: S.T. Menkehorst\nControleer bij last-minute wijzigingen a
- ltijd Voetbal.nl.
+SUMMARY:Union O15-2 - SJO SCP/DSZ O15-2 (2 - 0)
+DESCRIPTION:Competitie\nEindstand: 2 - 0\nVeld: 4\nScheidsrechter: S.T. M
+ enkehorst\nControleer bij last-minute wijzigingen altijd Voetbal.nl.
 URL:https://www.vv-scp.nl/524/32923/laatste-uitslagen/wedstrijd-details/
 STATUS:CONFIRMED
 SEQUENCE:0
-LOCATION:Kluissestraat 2\, 6581 KW Malden
 END:VEVENT
 BEGIN:VEVENT
 UID:wedstrijd-32929@vv-scp.nl
