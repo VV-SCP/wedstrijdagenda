@@ -23,13 +23,14 @@
   },
   "wedstrijdnummer:100791": {
     "initiele_controle_gedaan": true,
-    "laatst_gecontroleerd": "2026-11-28T21:56:52+01:00",
+    "laatst_gecontroleerd": "2026-12-10T19:19:23+01:00",
     "wedstrijd_datum": "2026-12-12T14:45:00+01:00",
     "signature": "cd43101fae4f05a9f9ea",
     "accommodatie": "Sportpark De Zoom",
     "adres": "Zoomweg 4, 6704 PE Wageningen",
     "parser_versie": 2,
-    "controle_14d_gedaan": true
+    "controle_14d_gedaan": true,
+    "controle_48u_gedaan": true
   },
   "wedstrijdnummer:100917": {
     "initiele_controle_gedaan": true,
@@ -55,13 +56,14 @@
   },
   "wedstrijdnummer:101143": {
     "initiele_controle_gedaan": true,
-    "laatst_gecontroleerd": "2026-12-09T01:10:38+01:00",
+    "laatst_gecontroleerd": "2026-12-10T19:19:23+01:00",
     "wedstrijd_datum": "2026-12-12T12:45:00+01:00",
-    "signature": "fa57d9cb0593069402bf",
+    "signature": "a77d570e29c0abbf3050",
     "accommodatie": "Sportpark De Schoonhorst",
     "adres": "Energieweg 45, 6541 CW Nijmegen",
     "parser_versie": 2,
-    "controle_14d_gedaan": true
+    "controle_14d_gedaan": true,
+    "controle_48u_gedaan": true
   },
   "wedstrijdnummer:101289": {
     "initiele_controle_gedaan": true,
@@ -383,11 +385,12 @@
   },
   "wedstrijdnummer:12228": {
     "initiele_controle_gedaan": true,
-    "laatst_gecontroleerd": "2026-10-28T10:43:48+01:00",
-    "wedstrijd_datum": "2027-01-24T10:00:00+01:00",
-    "signature": "0a6ef154f3c955987b27",
-    "accommodatie": "Sportpark",
-    "adres": "De Pas De Pas 3, 6662 BK Elst"
+    "laatst_gecontroleerd": "2026-12-10T19:19:23+01:00",
+    "wedstrijd_datum": "2027-01-24T10:30:00+01:00",
+    "signature": "e7f7dca715eae51d0eba",
+    "accommodatie": "Sportpark De Pas",
+    "adres": "De Pas 3, 6662 BK Elst",
+    "parser_versie": 2
   },
   "wedstrijdnummer:12636": {
     "initiele_controle_gedaan": true,
@@ -2165,11 +2168,11 @@
   },
   "wedstrijdnummer:95963": {
     "initiele_controle_gedaan": true,
-    "laatst_gecontroleerd": "2026-12-09T01:10:38+01:00",
-    "wedstrijd_datum": "2026-12-19T10:30:00+01:00",
-    "signature": "1cfd5aad9d43f7ee3622",
-    "accommodatie": "Sportpark Brakkenstein",
-    "adres": "Heemraadstraat 9, 6525 TG Nijmegen",
+    "laatst_gecontroleerd": "2026-12-10T19:19:23+01:00",
+    "wedstrijd_datum": "2026-12-14T20:00:00+01:00",
+    "signature": "dd18d7400edca7314fbf",
+    "accommodatie": "Sportpark Schravenhof",
+    "adres": "Hosterd 65, 6655 AE Puiflijk",
     "parser_versie": 2,
     "controle_14d_gedaan": true,
     "controle_48u_gedaan": true
@@ -2261,13 +2264,14 @@
   },
   "wedstrijdnummer:98070": {
     "initiele_controle_gedaan": true,
-    "laatst_gecontroleerd": "2026-12-09T01:10:38+01:00",
+    "laatst_gecontroleerd": "2026-12-10T19:19:23+01:00",
     "wedstrijd_datum": "2026-12-12T12:00:00+01:00",
-    "signature": "3e8c0151f4f9da35c240",
+    "signature": "fd446e7881560eb2df34",
     "parser_versie": 2,
     "accommodatie": "Sportpark Walburgen",
     "adres": "Nijmeegsestraat 65 B, 6691 CM Gendt",
-    "controle_14d_gedaan": true
+    "controle_14d_gedaan": true,
+    "controle_48u_gedaan": true
   },
   "wedstrijdnummer:99014": {
     "initiele_controle_gedaan": true,

@@ -159,15 +159,15 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wedstrijd-32275@vv-scp.nl
 DTSTAMP:20261210T000000Z
-DTSTART;TZID=Europe/Amsterdam:20270124T100000
-DTEND;TZID=Europe/Amsterdam:20270124T120000
+DTSTART;TZID=Europe/Amsterdam:20270124T103000
+DTEND;TZID=Europe/Amsterdam:20270124T123000
 SUMMARY:Spero 3 - SCP 2
-DESCRIPTION:Competitie\nAccommodatie: Sportpark\nVeld: veld 1-Spero hoofd
- veld\nControleer bij last-minute wijzigingen altijd Voetbal.nl.
+DESCRIPTION:Competitie\nAccommodatie: Sportpark De Pas\nVeld: veld 2-Sper
+ o veld 2\nControleer bij last-minute wijzigingen altijd Voetbal.nl.
 URL:https://www.vv-scp.nl/524/32275/laatste-uitslagen/wedstrijd-details/
 STATUS:CONFIRMED
 SEQUENCE:0
-LOCATION:De Pas De Pas 3\, 6662 BK Elst
+LOCATION:De Pas 3\, 6662 BK Elst
 END:VEVENT
 BEGIN:VEVENT
 UID:wedstrijd-32371@vv-scp.nl
