@@ -134,14 +134,12 @@ UID:wedstrijd-32752@vv-scp.nl
 DTSTAMP:20261212T000000Z
 DTSTART;TZID=Europe/Amsterdam:20261212T120000
 DTEND;TZID=Europe/Amsterdam:20261212T140000
-SUMMARY:De Bataven O15-1 - SJO SCP/DSZ O15-1
-DESCRIPTION:Competitie\nAccommodatie: Sportpark Walburgen\nVeld: veld 3\n
- Scheidsrechter: D.J. Jabroer\nControleer bij last-minute wijzigingen alt
- ijd Voetbal.nl.
+SUMMARY:De Bataven O15-1 - SJO SCP/DSZ O15-1 (2 - 2)
+DESCRIPTION:Competitie\nEindstand: 2 - 2\nVeld: 3\nScheidsrechter: D.J. J
+ abroer\nControleer bij last-minute wijzigingen altijd Voetbal.nl.
 URL:https://www.vv-scp.nl/524/32752/laatste-uitslagen/wedstrijd-details/
 STATUS:CONFIRMED
 SEQUENCE:0
-LOCATION:Nijmeegsestraat 65 B\, 6691 CM Gendt
 END:VEVENT
 BEGIN:VEVENT
 UID:wedstrijd-33321@vv-scp.nl
