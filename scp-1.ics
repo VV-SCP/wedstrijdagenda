@@ -190,4 +190,173 @@ URL:https://www.vv-scp.nl/524/33310/laatste-uitslagen/wedstrijd-details/
 STATUS:CONFIRMED
 SEQUENCE:0
 END:VEVENT
+BEGIN:VEVENT
+UID:wedstrijd-33409@vv-scp.nl
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270124T143000
+DTEND;TZID=Europe/Amsterdam:20270124T163000
+SUMMARY:Alverna 1 - SCP 1
+DESCRIPTION:Competitie\nAccommodatie: Sportpark Bospad\nVeld: veld 1\nCon
+ troleer bij last-minute wijzigingen altijd Voetbal.nl.
+URL:https://www.vv-scp.nl/524/33409/laatste-uitslagen/wedstrijd-details/
+STATUS:CONFIRMED
+SEQUENCE:0
+LOCATION:Bospad 5\, 6603 AR Wijchen
+END:VEVENT
+BEGIN:VEVENT
+UID:wedstrijd-33373@vv-scp.nl
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270131T140000
+DTEND;TZID=Europe/Amsterdam:20270131T160000
+SUMMARY:SCP 1 - RODA '28 1
+DESCRIPTION:Competitie\nAccommodatie: Sportpark Schravenhof\nVeld: veld 1
+ \nControleer bij last-minute wijzigingen altijd Voetbal.nl.
+URL:https://www.vv-scp.nl/524/33373/laatste-uitslagen/wedstrijd-details/
+STATUS:CONFIRMED
+SEQUENCE:0
+LOCATION:Hosterd 65\, 6655 AE Puiflijk
+END:VEVENT
+BEGIN:VEVENT
+UID:wedstrijd-33359@vv-scp.nl
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270214T140000
+DTEND;TZID=Europe/Amsterdam:20270214T160000
+SUMMARY:NEC 1 - SCP 1
+DESCRIPTION:Competitie\nAccommodatie: De Goffert complex De Eendracht\nVe
+ ld: veld 1\nControleer bij last-minute wijzigingen altijd Voetbal.nl.
+URL:https://www.vv-scp.nl/524/33359/laatste-uitslagen/wedstrijd-details/
+STATUS:CONFIRMED
+SEQUENCE:0
+LOCATION:Steinweglaan 3\, 6532 AE Nijmegen
+END:VEVENT
+BEGIN:VEVENT
+UID:wedstrijd-33387@vv-scp.nl
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270228T140000
+DTEND;TZID=Europe/Amsterdam:20270228T160000
+SUMMARY:AVIOS/DBV 1 - SCP 1
+DESCRIPTION:Competitie\nAccommodatie: Sportpark De Hoge Hof - DBV\nVeld: 
+ veld 1\nControleer bij last-minute wijzigingen altijd Voetbal.nl.
+URL:https://www.vv-scp.nl/524/33387/laatste-uitslagen/wedstrijd-details/
+STATUS:CONFIRMED
+SEQUENCE:0
+LOCATION:Hogenhofstraat 10 A\, 6627 KC Maasbommel
+END:VEVENT
+BEGIN:VEVENT
+UID:wedstrijd-33376@vv-scp.nl
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270307T140000
+DTEND;TZID=Europe/Amsterdam:20270307T160000
+SUMMARY:SCP 1 - Niftrik 1
+DESCRIPTION:Competitie\nAccommodatie: Sportpark Schravenhof\nVeld: veld 1
+ \nControleer bij last-minute wijzigingen altijd Voetbal.nl.
+URL:https://www.vv-scp.nl/524/33376/laatste-uitslagen/wedstrijd-details/
+STATUS:CONFIRMED
+SEQUENCE:0
+LOCATION:Hosterd 65\, 6655 AE Puiflijk
+END:VEVENT
+BEGIN:VEVENT
+UID:wedstrijd-33411@vv-scp.nl
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270314T143000
+DTEND;TZID=Europe/Amsterdam:20270314T163000
+SUMMARY:DIOSA 1 - SCP 1
+DESCRIPTION:Competitie\nAccommodatie: Sportpark De Wissen\nVeld: veld 1\n
+ Controleer bij last-minute wijzigingen altijd Voetbal.nl.
+URL:https://www.vv-scp.nl/524/33411/laatste-uitslagen/wedstrijd-details/
+STATUS:CONFIRMED
+SEQUENCE:0
+LOCATION:Eindsestraat 43\, 6613 AR Balgoij
+END:VEVENT
+BEGIN:VEVENT
+UID:wedstrijd-33424@vv-scp.nl
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270321T140000
+DTEND;TZID=Europe/Amsterdam:20270321T160000
+SUMMARY:SCP 1 - AAC-Olympia 1
+DESCRIPTION:Competitie\nAccommodatie: Sportpark Schravenhof\nVeld: veld 1
+ \nControleer bij last-minute wijzigingen altijd Voetbal.nl.
+URL:https://www.vv-scp.nl/524/33424/laatste-uitslagen/wedstrijd-details/
+STATUS:CONFIRMED
+SEQUENCE:0
+LOCATION:Hosterd 65\, 6655 AE Puiflijk
+END:VEVENT
+BEGIN:VEVENT
+UID:wedstrijd-33420@vv-scp.nl
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270404T140000
+DTEND;TZID=Europe/Amsterdam:20270404T160000
+SUMMARY:Nijmegen 1 - SCP 1
+DESCRIPTION:Competitie\nAccommodatie: Sportpark Oscar Carre\nVeld: veld 1
+ \nControleer bij last-minute wijzigingen altijd Voetbal.nl.
+URL:https://www.vv-scp.nl/524/33420/laatste-uitslagen/wedstrijd-details/
+STATUS:CONFIRMED
+SEQUENCE:0
+LOCATION:Oscar Carrestraat 102\, 6542 VB Nijmegen
+END:VEVENT
+BEGIN:VEVENT
+UID:wedstrijd-33352@vv-scp.nl
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270411T140000
+DTEND;TZID=Europe/Amsterdam:20270411T160000
+SUMMARY:SCP 1 - Aquila 1
+DESCRIPTION:Competitie\nAccommodatie: Sportpark Schravenhof\nVeld: veld 1
+ \nControleer bij last-minute wijzigingen altijd Voetbal.nl.
+URL:https://www.vv-scp.nl/524/33352/laatste-uitslagen/wedstrijd-details/
+STATUS:CONFIRMED
+SEQUENCE:0
+LOCATION:Hosterd 65\, 6655 AE Puiflijk
+END:VEVENT
+BEGIN:VEVENT
+UID:wedstrijd-33361@vv-scp.nl
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270418T140000
+DTEND;TZID=Europe/Amsterdam:20270418T160000
+SUMMARY:SCP 1 - SCD '33 1
+DESCRIPTION:Competitie\nAccommodatie: Sportpark Schravenhof\nVeld: veld 1
+ \nControleer bij last-minute wijzigingen altijd Voetbal.nl.
+URL:https://www.vv-scp.nl/524/33361/laatste-uitslagen/wedstrijd-details/
+STATUS:CONFIRMED
+SEQUENCE:0
+LOCATION:Hosterd 65\, 6655 AE Puiflijk
+END:VEVENT
+BEGIN:VEVENT
+UID:wedstrijd-33389@vv-scp.nl
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270425T140000
+DTEND;TZID=Europe/Amsterdam:20270425T160000
+SUMMARY:SV Waalstad 1 - SCP 1
+DESCRIPTION:Competitie\nAccommodatie: Sportpark Stadijk-Zuid\nVeld: veld 
+ 1\nControleer bij last-minute wijzigingen altijd Voetbal.nl.
+URL:https://www.vv-scp.nl/524/33389/laatste-uitslagen/wedstrijd-details/
+STATUS:CONFIRMED
+SEQUENCE:0
+LOCATION:Staddijk 35\, 6537 TW Nijmegen
+END:VEVENT
+BEGIN:VEVENT
+UID:wedstrijd-33412@vv-scp.nl
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270509T140000
+DTEND;TZID=Europe/Amsterdam:20270509T160000
+SUMMARY:SCP 1 - NEC 1
+DESCRIPTION:Competitie\nAccommodatie: Sportpark Schravenhof\nVeld: veld 1
+ \nControleer bij last-minute wijzigingen altijd Voetbal.nl.
+URL:https://www.vv-scp.nl/524/33412/laatste-uitslagen/wedstrijd-details/
+STATUS:CONFIRMED
+SEQUENCE:0
+LOCATION:Hosterd 65\, 6655 AE Puiflijk
+END:VEVENT
+BEGIN:VEVENT
+UID:wedstrijd-33371@vv-scp.nl
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=Europe/Amsterdam:20270517T140000
+DTEND;TZID=Europe/Amsterdam:20270517T160000
+SUMMARY:Unitas '28 1 - SCP 1
+DESCRIPTION:Competitie\nAccommodatie: Sportpark De Parken (Unitas '28)\nV
+ eld: veld 1\nControleer bij last-minute wijzigingen altijd Voetbal.nl.
+URL:https://www.vv-scp.nl/524/33371/laatste-uitslagen/wedstrijd-details/
+STATUS:CONFIRMED
+SEQUENCE:0
+LOCATION:Parkenstraat 0\, 6659 BD Wamel
+END:VEVENT
 END:VCALENDAR
