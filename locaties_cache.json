@@ -375,9 +375,9 @@
   },
   "wedstrijdnummer:11831": {
     "initiele_controle_gedaan": true,
-    "laatst_gecontroleerd": "2026-12-16T07:35:11+01:00",
+    "laatst_gecontroleerd": "2026-12-24T00:00:02+01:00",
     "wedstrijd_datum": "2027-02-21T10:00:00+01:00",
-    "signature": "db06135b29668ec9fb19",
+    "signature": "3950ba8a3b1bf328aad2",
     "accommodatie": "Sportpark De Blatenplak",
     "adres": "Blatenplak 49, 6644 CH Ewijk",
     "controle_14d_gedaan": true,
@@ -386,92 +386,102 @@
   },
   "wedstrijdnummer:12228": {
     "initiele_controle_gedaan": true,
-    "laatst_gecontroleerd": "2026-12-10T19:19:23+01:00",
+    "laatst_gecontroleerd": "2026-12-24T00:00:02+01:00",
     "wedstrijd_datum": "2027-01-24T10:30:00+01:00",
-    "signature": "e7f7dca715eae51d0eba",
+    "signature": "a374f9ae7b7478ce0b12",
     "accommodatie": "Sportpark De Pas",
     "adres": "De Pas 3, 6662 BK Elst",
     "parser_versie": 2
   },
   "wedstrijdnummer:12636": {
     "initiele_controle_gedaan": true,
-    "laatst_gecontroleerd": "2026-10-28T10:43:48+01:00",
+    "laatst_gecontroleerd": "2026-12-24T00:00:02+01:00",
     "wedstrijd_datum": "2027-01-31T11:00:00+01:00",
-    "signature": "16cd47fd711a99f74c3f",
-    "accommodatie": "Sportpark",
-    "adres": "Schravenhof Hosterd 65, 6655 AE Puiflijk"
+    "signature": "a737fa35023cfc0c2ab7",
+    "accommodatie": "Sportpark Schravenhof",
+    "adres": "Hosterd 65, 6655 AE Puiflijk",
+    "parser_versie": 2
   },
   "wedstrijdnummer:13120": {
     "initiele_controle_gedaan": true,
-    "laatst_gecontroleerd": "2026-10-28T10:43:48+01:00",
+    "laatst_gecontroleerd": "2026-12-24T00:00:02+01:00",
     "wedstrijd_datum": "2027-04-25T12:00:00+02:00",
-    "signature": "b84d2a1207039345ae16",
-    "accommodatie": "Sportpark",
-    "adres": "De Schoonhorst Energieweg 45, 6541 CW Nijmegen"
+    "signature": "c15a0c3c2668769201b0",
+    "accommodatie": "Sportpark De Schoonhorst",
+    "adres": "Energieweg 45, 6541 CW Nijmegen",
+    "parser_versie": 2
   },
   "wedstrijdnummer:13636": {
     "initiele_controle_gedaan": true,
-    "laatst_gecontroleerd": "2026-10-28T10:43:48+01:00",
+    "laatst_gecontroleerd": "2026-12-24T00:00:02+01:00",
     "wedstrijd_datum": "2027-03-07T11:00:00+01:00",
-    "signature": "3c508880217c8c0a7db7",
-    "accommodatie": "Sportpark",
-    "adres": "Schravenhof Hosterd 65, 6655 AE Puiflijk"
+    "signature": "dbb1d1e4555ea3397e63",
+    "accommodatie": "Sportpark Schravenhof",
+    "adres": "Hosterd 65, 6655 AE Puiflijk",
+    "parser_versie": 2
   },
   "wedstrijdnummer:14062": {
     "initiele_controle_gedaan": true,
-    "laatst_gecontroleerd": "2026-10-28T10:43:48+01:00",
+    "laatst_gecontroleerd": "2026-12-24T00:00:02+01:00",
     "wedstrijd_datum": "2027-03-14T14:30:00+01:00",
-    "signature": "58b2caa7f5bd959370d9",
-    "accommodatie": "Sportpark",
-    "adres": "Brakkenstein Heemraadstraat 9, 6525 TG Nijmegen"
+    "signature": "f09b8e43b16da463fd4c",
+    "accommodatie": "Sportpark Brakkenstein",
+    "adres": "Heemraadstraat 9, 6525 TG Nijmegen",
+    "parser_versie": 2
   },
   "wedstrijdnummer:14631": {
     "initiele_controle_gedaan": true,
-    "laatst_gecontroleerd": "2026-10-28T10:43:48+01:00",
+    "laatst_gecontroleerd": "2026-12-24T00:00:02+01:00",
     "wedstrijd_datum": "2027-03-21T11:00:00+01:00",
-    "signature": "6c573ea002ed114e9b4f",
-    "accommodatie": "Sportpark",
-    "adres": "Schravenhof Hosterd 65, 6655 AE Puiflijk"
+    "signature": "c84d020daea3ccaf149e",
+    "accommodatie": "Sportpark Schravenhof",
+    "adres": "Hosterd 65, 6655 AE Puiflijk",
+    "parser_versie": 2
   },
   "wedstrijdnummer:14981": {
     "initiele_controle_gedaan": true,
-    "laatst_gecontroleerd": "2026-10-28T10:43:48+01:00",
+    "laatst_gecontroleerd": "2026-12-24T00:00:02+01:00",
     "wedstrijd_datum": "2027-04-04T11:00:00+02:00",
-    "signature": "c2913a22c3adc142a4d5",
-    "accommodatie": "Sportpark",
-    "adres": "De Ringelenberg Schriksestraat 22, 6654 AN Afferden"
+    "signature": "12a334ef3e4f2c8b320e",
+    "accommodatie": "Sportpark De Ringelenberg",
+    "adres": "Schriksestraat 22, 6654 AN Afferden",
+    "parser_versie": 2
   },
   "wedstrijdnummer:15634": {
     "initiele_controle_gedaan": true,
-    "laatst_gecontroleerd": "2026-10-28T10:43:48+01:00",
+    "laatst_gecontroleerd": "2026-12-24T00:00:02+01:00",
     "wedstrijd_datum": "2027-04-11T11:00:00+02:00",
-    "signature": "05b10afe7061c213ac2d",
-    "accommodatie": "Sportpark",
-    "adres": "Schravenhof Hosterd 65, 6655 AE Puiflijk"
+    "signature": "a3661056dee7eead006a",
+    "accommodatie": "Sportpark Schravenhof",
+    "adres": "Hosterd 65, 6655 AE Puiflijk",
+    "parser_versie": 2
   },
   "wedstrijdnummer:15963": {
     "initiele_controle_gedaan": true,
-    "laatst_gecontroleerd": "2026-10-28T10:43:48+01:00",
+    "laatst_gecontroleerd": "2026-12-24T00:00:02+01:00",
     "wedstrijd_datum": "2027-04-18T11:00:00+02:00",
-    "signature": "050c90af376fecb777a8",
-    "accommodatie": "Sportpark",
-    "adres": "Schravenhof Hosterd 65, 6655 AE Puiflijk"
+    "signature": "9c5f66ad0f422bddf9f2",
+    "accommodatie": "Sportpark Schravenhof",
+    "adres": "Hosterd 65, 6655 AE Puiflijk",
+    "parser_versie": 2
   },
   "wedstrijdnummer:16470": {
     "initiele_controle_gedaan": true,
-    "laatst_gecontroleerd": "2026-10-28T10:43:48+01:00",
+    "laatst_gecontroleerd": "2026-12-24T00:00:02+01:00",
     "wedstrijd_datum": "2027-05-23T09:45:00+02:00",
-    "signature": "d64916bf2a28cbbd7db0",
-    "accommodatie": "Sportpark",
-    "adres": "Brakkenstein Heemraadstraat 9, 6525 TG Nijmegen"
+    "signature": "409880a49e6b7d8d9b7c",
+    "accommodatie": "Sportpark Brakkenstein",
+    "adres": "Heemraadstraat 9, 6525 TG Nijmegen",
+    "parser_versie": 2
   },
   "wedstrijdnummer:17044": {
     "initiele_controle_gedaan": true,
-    "laatst_gecontroleerd": "2026-10-28T10:43:48+01:00",
+    "laatst_gecontroleerd": "2026-12-24T00:00:02+01:00",
     "wedstrijd_datum": "2027-05-09T11:00:00+02:00",
-    "signature": "552ed0e00cb172ea930d",
-    "accommodatie": "Sportpark",
-    "adres": "Schravenhof Hosterd 65, 6655 AE Puiflijk"
+    "signature": "f796b1ed85b99e211acb",
+    "accommodatie": "Sportpark Schravenhof",
+    "adres": "Hosterd 65, 6655 AE Puiflijk",
+    "parser_versie": 2
   },
   "wedstrijdnummer:23115": {
     "initiele_controle_gedaan": true,
@@ -2238,11 +2248,12 @@
   },
   "wedstrijdnummer:9639": {
     "initiele_controle_gedaan": true,
-    "laatst_gecontroleerd": "2026-10-28T10:43:48+01:00",
+    "laatst_gecontroleerd": "2026-12-24T00:00:02+01:00",
     "wedstrijd_datum": "2027-02-14T11:00:00+01:00",
-    "signature": "ffcd94829bb48ee33088",
-    "accommodatie": "Sportpark",
-    "adres": "Schravenhof Hosterd 65, 6655 AE Puiflijk"
+    "signature": "07a0eb5195273ecf5957",
+    "accommodatie": "Sportpark Schravenhof",
+    "adres": "Hosterd 65, 6655 AE Puiflijk",
+    "parser_versie": 2
   },
   "wedstrijdnummer:96456": {
     "initiele_controle_gedaan": true,
